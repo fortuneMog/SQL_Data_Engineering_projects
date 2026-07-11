@@ -29,7 +29,7 @@ WHERE jpf.job_country = 'United States'
 GROUP BY cd.name
 HAVING COUNT(jpf.job_id) > 3000
 ORDER BY postings_count DESC
-LIMIT 10;
+LIMIT 50;
 
 SELECT DISTINCT 
 FROM;
