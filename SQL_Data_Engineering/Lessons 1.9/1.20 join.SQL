@@ -1,5 +1,4 @@
 SELECT
-    job_id,
     job_title,
     name AS company_name,
     jpf.location AS company_location,
