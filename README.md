@@ -1,17 +1,11 @@
-# SQL Data Engineering Portfolio
+# SQL Data Engineering Projects
 
-Welcome to my Data Engineering portfolio! This repository contains projects demonstrating my skills in SQL, data analysis, and building data pipelines.
+The following projects are a collection of SQL projects that I have worked on to practice and reinforce my skills w/ data engineering tools.
 
-## 🚀 Projects
+> Click the project name below to view the tools I used to build these!
 
-### 1. [Exploratory Data Analysis (EDA): Job Market Analytics](./SQL_Data_Engineering/1_EDA)
-An in-depth analysis of the data engineering job market, focusing on the most in-demand and highest-paying skills. 
+## Projects
 
-**Key Skills Demonstrated:**
-- Complex Multi-table Joins
-- Aggregations and Grouping
-- Common Table Expressions (CTEs)
-- Performance Optimization
+### 🔗 [1_EDA/](./SQL_Data_Engineering/1_EDA/) - Exploratory Data Analysis
 
----
-*Created by [Fortune Mogoeng](https://github.com/fortuneMog)*
+![EDA Project Overview](./SQL_Data_Engineering/1_EDA/images/1_1_Project1_EDA.png)
